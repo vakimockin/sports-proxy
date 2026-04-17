@@ -1,0 +1,13 @@
+[project]
+name = "sports-proxy"
+version = "0.1.0"
+description = "Generic Sports Proxy"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.135.3",
+    "httpx>=0.28.1",
+    "ruff>=0.15.10",
+    "ty>=0.0.30",
+    "uvicorn>=0.44.0",
+]
